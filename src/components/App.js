@@ -1,12 +1,14 @@
-
 import React from "react";
+import Provider from "react-redux"
 import './../styles/App.css';
+import BooksTable from "./BooksTable";
+import store from "../redux/store";
 
 const App = () => {
   return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
+    <Provider store={store}>
+        <BooksTable />
+    </Provider>
   )
 }
 
